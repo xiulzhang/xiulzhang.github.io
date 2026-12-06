@@ -8,7 +8,7 @@ The site is five static pages with one shared stylesheet (`style.css`): `index.h
 - `img/`: fieldwork photos resized for the web (1400 px long edge, 110 to 360 KB each).
 - `font/name-zh.woff2`: Source Han Serif SC cut down to the three characters 张琇玲 (2.7 KB). The full font `font/SourceHanSerifSC-VF.otf` (55 MB) stays local and is not published (listed in `.gitignore`). If the Chinese name changes, rebuild with `python -m fontTools.subset font/SourceHanSerifSC-VF.otf --text="..." --flavor=woff2 --output-file=font/name-zh.woff2`.
 - `raw_photos/`: the original photos. Not published (listed in `.gitignore`).
-- `cv.pdf`: **missing**. Compile `../CV.tex` on Overleaf (no LaTeX on this machine), download as `cv.pdf`, and put it here.
+- `cv.pdf`: the CV, compiled from `../CV.tex` on Overleaf (no LaTeX on this machine). To refresh, download the new PDF as `cv.pdf` here and update the "Last updated" line in `cv.html`.
 
 ## Fieldwork Gallery
 `fieldwork.html` is a grid of photos, each a `<figure>` with a one-line `<figcaption>`, inside `<div class="shots">`. To add a photo, copy a `<figure>`. Width classes: `w12` (full width) or `w6` + `w6` (two side by side); add `wide` for a 16:9 crop or `tall` for portrait photos. To resize a new photo, drop the original into `raw_photos/` and resize with Pillow (1400 px long edge, quality 82) or any image tool; keep files under 500 KB.
